@@ -1,0 +1,26 @@
+{
+  "faq_billing": {
+    "article_id": "BIL_001",
+    "content": "Your monthly bill includes line rental, broadband subscription, and any add-ons. A detailed PDF is available in your online account."
+  },
+  "faq_contract": {
+    "article_id": "CON_002",
+    "content": "Your minimum contract term is 12 months. Early termination fee is £10 per remaining month. Contract end date is shown on your bill."
+  },
+  "faq_order_status": {
+    "article_id": "ORD_003",
+    "content": "You can check your order status by logging into your ConnectNow account or by texting STATUS to 2020. Delivery takes 3-5 business days."
+  },
+  "faq_outage": {
+    "article_id": "OUT_004",
+    "content": "Visit our outage map at connectnow.com/outage or say 'check outage' after this call. There is no known outage in your area at this time."
+  },
+  "faq_router_troubleshooting": {
+    "article_id": "RTR_005",
+    "content": "Unplug your router for 30 seconds, then plug it back in. Wait 2 minutes for lights to stabilize. If still offline, press the reset button for 10 seconds."
+  },
+  "faq_package_features": {
+    "article_id": "PKG_006",
+    "content": "Our Unlimited plan includes 500 Mbps download speed, unlimited data, free router, and 24/7 UK-based support."
+  }
+}
